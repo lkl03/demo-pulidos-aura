@@ -1,2 +1,7 @@
-# demo-pulidos-aura
-Demo web para Pulidos Aura — diseñada por eterlab.
+# Pulidos Aura
+
+Sitio web demo diseñado por [eterlab.](https://eterlab.co)
+
+## Editar
+
+Modificá `index.html` para personalizar el sitio.
